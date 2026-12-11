@@ -1,0 +1,4 @@
+.idx/
+.vscode/
+.codesandbox/
+node_modules/
